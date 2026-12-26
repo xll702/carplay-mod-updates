@@ -1,0 +1,10 @@
+{
+  "packageName": "com.ganfandw.carplay",
+  "version": "1.4.1-20261223-5",
+  "fileName": "CarPlay-1.4.1-20261223-5-mod-v6fast3.apk",
+  "size": 25932294,
+  "sha256": "645cb93b909601fb515ea49b49abf94d065c94cd2f5692183e163c57be17be7f",
+  "downloadUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/xll702/carplay-mod-updates/main/CarPlay-1.4.1-20261223-5-mod-v6fast3.apk",
+  "note": "自托管更新通道初始化版本：v6fast3 中文输入修复版（保留切源暂停/续播、自启前台守卫、首启提速和音频优化）。",
+  "updatedAt": "2026-12-26 09:50:00"
+}
