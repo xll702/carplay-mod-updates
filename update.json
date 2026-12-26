@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.carplay",
-  "version": "1.4.1-20261226-1",
-  "fileName": "CarPlay-1.4.1-20261226-1-custom.apk",
+  "version": "1.4.1-20261226-2",
+  "fileName": "CarPlay-1.4.1-20261226-2-custom.apk",
   "size": 25932294,
-  "sha256": "b1dc5e927e8b534ef3fa17bc1f5a3cafba4bead2fa723aa8e275f61f766999dd",
-  "downloadUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/xll702/carplay-mod-updates/main/CarPlay-1.4.1-20261226-1-custom.apk",
-  "note": "我们的更新源：包含 v6fast3 全部改动（切源暂停/切回续播、开机自启前台守卫、首启提速参数、无线 AAC 低延迟、中文输入修复）；新增原作者更新/我们的更新双通道选择，版本号改为 1.4.1-20261226-1。",
-  "updatedAt": "2026-12-26 02:24:00"
+  "sha256": "77df154f810e11ba1b426529b961e60d7b455ded93b00da9aa074fdaf87c158c",
+  "downloadUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/xll702/carplay-mod-updates/main/CarPlay-1.4.1-20261226-2-custom.apk",
+  "note": "Lang. 更新源：更新源文案改为“检测Lang.的更新 / 检测原版更新”；包含切源暂停/切回续播、开机自启前台守卫、首启提速、无线 AAC 低延迟、中文输入修复。",
+  "updatedAt": "2026-12-26 02:35:00"
 }
