@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.carplay",
-  "version": "1.4.1-20261226-3",
-  "fileName": "CarPlay-1.4.1-20261226-3-custom.apk",
-  "size": 25932294,
-  "sha256": "7d22e2a11b993fb90287014e28b19fa6126094b05ea57d48dcb2cf619a5af261",
-  "downloadUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/xll702/carplay-mod-updates/main/CarPlay-1.4.1-20261226-3-custom.apk",
-  "note": "修复切换更新源后点检测更新闪退：原版源地址不再使用错误占位值；无效自定义更新地址自动回退。其余功能与 20261226-2 相同。",
-  "updatedAt": "2026-12-26 11:55:00"
+  "version": "1.4.1-20261227-1",
+  "fileName": "CarPlay-1.4.1-20261227-1-custom.apk",
+  "size": 25899526,
+  "sha256": "8f0934e9b156af4f0ba49fbe0830ca66b51ccac21bbb81676926153e95a9350a",
+  "downloadUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/xll702/carplay-mod-updates/main/CarPlay-1.4.1-20261227-1-custom.apk",
+  "note": "无线首连优化：超时前每4秒多次补发 0x5703/0x4301；首连超时先复用热点与 iAP2 通道补发，不再立即关通道重来；等待 iPhone 入网后再开始15秒计时。其余功能同 20261226-3。",
+  "updatedAt": "2026-12-27 09:55:00"
 }
