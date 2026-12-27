@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.carplay",
-  "version": "1.4.1-20261227-5",
-  "fileName": "CarPlay-1.4.1-20261227-5-custom.apk",
+  "version": "1.4.1-20261227-6",
+  "fileName": "CarPlay-1.4.1-20261227-6-custom.apk",
   "size": 25965062,
-  "sha256": "725dd3370f160796d914ee74f37093918b2cc3927e33bbf9743aba8ca4deeaee",
-  "downloadUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/xll702/carplay-mod-updates/main/CarPlay-1.4.1-20261227-5-custom.apk",
-  "note": "基于原作者 20261226-10 重做：带来自选表盘自检、专辑封面虚化与切歌渐变；并合并全部自加功能：双更新源与换源闪退修复、切源暂停/切回续播、开机前台守卫(稳定4秒)、中文输入修复、首启提速、方控焦点、音频优化、息屏恢复/热点设置、无线首连多次补发与入网计时。",
-  "updatedAt": "2026-12-27 10:35:00"
+  "sha256": "bd494298013a3552210a90a8b01a88a46925537259fe7d53288afdb1bcd75dc8",
+  "downloadUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/xll702/carplay-mod-updates/main/CarPlay-1.4.1-20261227-6-custom.apk",
+  "note": "修复首连超时分支判断反了导致每次 15 秒直接报失败的问题；入网计时状态按每次连接尝试重置；其余同 20261227-5（基于作者 20261226-10 的全部功能）。",
+  "updatedAt": "2026-12-27 11:10:00"
 }
