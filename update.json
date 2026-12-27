@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.carplay",
-  "version": "1.4.1-20261227-3",
-  "fileName": "CarPlay-1.4.1-20261227-3-custom.apk",
-  "size": 25899526,
-  "sha256": "6496e678b7b0febad775bf3c67ca98a648f89b90457e08c322a534948c94af70",
-  "downloadUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/xll702/carplay-mod-updates/main/CarPlay-1.4.1-20261227-3-custom.apk",
-  "note": "恢复原版 FirstAirPlayTcpWatchdog 超时处理；保留无线首连优化：多次补发 0x5703/0x4301、超时先复用热点/iAP2 通道、等待入网后再开始15秒计时。其余同 20261226-3。",
-  "updatedAt": "2026-12-27 10:15:00"
+  "version": "1.4.1-20261227-5",
+  "fileName": "CarPlay-1.4.1-20261227-5-custom.apk",
+  "size": 25965062,
+  "sha256": "725dd3370f160796d914ee74f37093918b2cc3927e33bbf9743aba8ca4deeaee",
+  "downloadUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/xll702/carplay-mod-updates/main/CarPlay-1.4.1-20261227-5-custom.apk",
+  "note": "基于原作者 20261226-10 重做：带来自选表盘自检、专辑封面虚化与切歌渐变；并合并全部自加功能：双更新源与换源闪退修复、切源暂停/切回续播、开机前台守卫(稳定4秒)、中文输入修复、首启提速、方控焦点、音频优化、息屏恢复/热点设置、无线首连多次补发与入网计时。",
+  "updatedAt": "2026-12-27 10:35:00"
 }
