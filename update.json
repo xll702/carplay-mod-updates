@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.carplay",
-  "version": "1.4.1-20261227-6",
-  "fileName": "CarPlay-1.4.1-20261227-6-custom.apk",
+  "version": "1.4.1-20261228-1",
+  "fileName": "CarPlay-1.4.1-20261228-1-custom.apk",
   "size": 25965062,
-  "sha256": "bd494298013a3552210a90a8b01a88a46925537259fe7d53288afdb1bcd75dc8",
-  "downloadUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/xll702/carplay-mod-updates/main/CarPlay-1.4.1-20261227-6-custom.apk",
-  "note": "修复首连超时分支判断反了导致每次 15 秒直接报失败的问题；入网计时状态按每次连接尝试重置；其余同 20261227-5（基于作者 20261226-10 的全部功能）。",
-  "updatedAt": "2026-12-27 11:10:00"
+  "sha256": "9940e7137e7ed326199542f445b6906b0be7d1aa99ab3b804d54c2cea59c6925",
+  "downloadUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/xll702/carplay-mod-updates/main/CarPlay-1.4.1-20261228-1-custom.apk",
+  "note": "无线首连：每轮等待上限由15秒降为7秒，取消 retry=1 的4秒延长，每轮超时直接重建 iAP2 重试；保留多次补发与入网计时。其余同 20261227-6。",
+  "updatedAt": "2026-12-28 01:20:00"
 }
