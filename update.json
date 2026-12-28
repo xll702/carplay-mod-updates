@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.carplay",
-  "version": "1.4.1-20261228-2",
-  "fileName": "CarPlay-1.4.1-20261228-2-custom.apk",
+  "version": "1.4.1-20261228-6",
+  "fileName": "CarPlay-1.4.1-20261228-6-custom.apk",
   "size": 25965062,
-  "sha256": "5132c1082b1c157ed1e6798331f4194ecf0e1d2100105a8eb137ae5328c3bc5d",
-  "downloadUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/xll702/carplay-mod-updates/main/CarPlay-1.4.1-20261228-2-custom.apk",
-  "note": "无线首连恢复原作者看门狗逻辑：仅把无 AirPlay 会话等待上限从 35 秒缩短为 10 秒，保留首 TCP 保护、最多 2 次重建和同通道 8 秒/2~5 次补发；去掉 ARP 门控与 8 次重建。其余功能同 20261228-1。",
-  "updatedAt": "2026-12-28 10:34:00"
+  "sha256": "de8cf64b3c2e65f80784aa8875b11f5fda22c4cef279422c9bd609c76df74ed8",
+  "downloadUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/xll702/carplay-mod-updates/main/CarPlay-1.4.1-20261228-6-custom.apk",
+  "note": "去掉悬浮球与设置按钮；仅保留：无线首连沿用原作者10秒看门狗；热点在连接握手阶段保持共享外网，CarPlay 正常出画面后再禁止共享（不再建链前重启热点断网）。其余同 20261228-2。",
+  "updatedAt": "2026-12-28 12:01:00"
 }
