@@ -1,10 +1,10 @@
 {
   "packageName": "com.ganfandw.carplay",
-  "version": "1.4.1-20261228-7",
-  "fileName": "CarPlay-1.4.1-20261228-7-custom.apk",
+  "version": "1.4.1-20261228-8",
+  "fileName": "CarPlay-1.4.1-20261228-8-custom.apk",
   "size": 25965062,
-  "sha256": "5f1ef8f153d1a1990b04f96473a59455746e6b27137fe010ec0d36c262aa943d",
-  "downloadUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/xll702/carplay-mod-updates/main/CarPlay-1.4.1-20261228-7-custom.apk",
-  "note": "热点连接逻辑还原为原作者（移除延时禁网改动），保留10秒无线看门狗重置；Wi-Fi Direct 首TCP超时20s改为10s；Wi-Fi Direct 支持打开应用时自动恢复并自动连接。其余同 20261228-6。",
-  "updatedAt": "2026-12-29 09:38:00"
+  "sha256": "eb9b0e98076c3beee42f8805c5880417ff87c5eb6bc5110bd889e845383a6941",
+  "downloadUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/xll702/carplay-mod-updates/main/CarPlay-1.4.1-20261228-8-custom.apk",
+  "note": "无线看门狗/首TCP超时重建由10秒改为7秒；Wi-Fi Direct 恢复作者的手动连接门控（移除打开应用自动清暂停逻辑）。其余同 20261228-7。",
+  "updatedAt": "2026-12-29 12:22:00"
 }
